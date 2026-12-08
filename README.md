@@ -53,31 +53,7 @@ The power supply can be divided into several major sections:
 5. User Interface
 
 The overall concept is shown below:
-
-```text
-12V Adapter
-     │
-     ▼
-Input Protection
-     │
-     ▼
-Buck / Boost Power Stage
-     │
-     ▼
-Current & Voltage Measurement
-     │
-     ▼
-Microcontroller Control Loop
-     │
-     ├── DAC Voltage Control
-     ├── Display Interface
-     ├── USB Communication
-     └── User Input
-     │
-     ▼
- Adjustable Output
-     0V - 30V @ 5A
-```
+12V Adapter--> Input Protection--> Buck/Boost Stage--> Current& Votlage measurement--> Microcontroller processing loop with Encoder inputs, DAC control and Display Interfacte--> Output 0-30V @5A
 
 ---
 
@@ -232,7 +208,6 @@ The PSU includes:
 - Input filtering
 - Noise suppression through ferrite beads
 
-These features help protect both the power supply and any connected loads.
 
 ---
 
@@ -251,11 +226,6 @@ This project exposed me to several advanced engineering topics, including:
 
 ---
 
-# Final Thoughts
-
-This project was designed as much for learning as it was for practicality. The goal was not simply to build another adjustable power supply, but to understand how a modern digitally controlled laboratory PSU is designed from the component level upward.
-
-From the switching converters and measurement circuitry to the display system and firmware-controlled regulation, every major subsystem was intentionally designed and integrated into a single platform. The result is a custom programmable bench power supply capable of delivering up to 30V and 5A while providing a user experience similar to that of commercial laboratory equipment.
 This is what my Schematics are: <img width="1081" height="742" alt="image" src="https://github.com/user-attachments/assets/c52d603f-7936-4427-9902-96648162e738" />
 This is how my assembled PCB is supposed to look like:<img width="862" height="598" alt="image" src="https://github.com/user-attachments/assets/9f7bd9cf-4633-46ba-8413-e281c5948e68" />
 My PCB 2 Schematics: <img width="1437" height="696" alt="image" src="https://github.com/user-attachments/assets/88844f6d-5393-414a-8b00-0967007d8f23" />
@@ -336,24 +306,6 @@ BOM:
 
 ---
 
-## Project Totals
-
-| Category | Quantity |
-|-----------|---------:|
-| Integrated Circuits | 10 |
-| MOSFETs | 6 |
-| Diodes | 3 |
-| Inductors | 3 |
-| Crystals | 2 |
-| Connectors | 7 |
-| Displays | 3 |
-| Rotary Encoders | 2 |
-| Switches | 1 |
-| Capacitors | 41 |
-| Resistors | 31 |
-| Protection Devices | 3 |
-
----
 
 # Final Project Cost
 
