@@ -237,40 +237,71 @@ How my Case and the finished product is supposed to look:
 <img width="503" height="677" alt="image" src="https://github.com/user-attachments/assets/df9c3501-745c-4bb7-b33d-4da8079fb5f0" />
 
 BOM:
+
 # Bill of Materials (BOM)
 
-| Designator(s) | Component | Quantity | Description | Source |
-|--------------|------------|----------|-------------|---------|
-| U1 | ATmega328P | 1 | Main microcontroller | Robu.in |
-| U2 | CH340G | 1 | USB-to-UART interface | JLCPCB |
-| U3 | MCP4725A0T-E/CH | 1 | 12-bit DAC for voltage control | Robu.in |
-| U4 | INA260 | 1 | Voltage, current, and power monitor | JLCPCB |
-| U5 | LM5116MHX | 1 | Synchronous buck controller | JLCPCB |
-| U6 | LM51231QRGRRQ1 | 1 | Synchronous boost controller | JLCPCB |
-| U11 | TPS54202DDCR | 1 | Auxiliary buck regulator | Robu.in |
-| U8, U9, U10 | MAX7219M/TR | 3 | LED display drivers | JLCPCB |
-| Q1, Q2, Q5, Q6 | SI7850DP | 4 | Power MOSFETs | Robu.in |
-| Q3, Q4 | BSC014N06NS | 2 | Boost stage power MOSFETs | JLCPCB |
-| L1 | 10 µH Inductor | 1 | Power filtering inductor | JLCPCB |
-| L2 | 8.2 µH Inductor | 1 | Main buck converter inductor | JLCPCB |
-| L3 | 6 µH Inductor | 1 | Boost converter inductor | JLCPCB |
-| D1, D2 | SMBJ33A | 2 | TVS surge protection diodes | JLCPCB |
-| D3 | CMPD2003 | 1 | Signal diode | JLCPCB |
-| U7 | 2920L500/30GR | 1 | Resettable polyfuse | JLCPCB |
-| DC1 | DC-005-A200 | 1 | DC barrel jack input | JLCPCB |
-| J1 | USB Type-C Receptacle | 1 | USB connectivity | JLCPCB |
-| J2, J4, J5 | 2×6 Pin Header | 3 | Expansion/programming headers | JLCPCB |
-| J3 | 2-Pin Screw Terminal | 1 | PSU output connector | JLCPCB |
-| J6, J7 | 1×3 Pin Header | 2 | Auxiliary headers | JLCPCB |
-| Y1 | 16 MHz Crystal | 1 | ATmega328P clock source | JLCPCB |
-| Y2 | 12 MHz Crystal | 1 | CH340G clock source | JLCPCB |
-| SW1, SW2 | EC11 Rotary Encoder | 2 | User input controls | JLCPCB |
-| SW3 | RS601A-1020013BB | 1 | Power/control switch | JLCPCB |
-| LED1, LED2, LED3 | SR420561N | 3 | Seven-segment LED displays | JLCPCB |
-| FB1 | Ferrite Bead | 1 | EMI suppression | JLCPCB |
-| FID1, FID2, FID3 | Fiducials | 3 | PCB assembly alignment markers | JLCPCB |
-| All Capacitors (C1–C41) | Mixed Values | 41 | Decoupling, filtering, compensation, and bulk storage capacitors | JLCPCB |
-| All Resistors (R1–R31) | Mixed Values | 31 | Feedback, sensing, compensation, pull-ups, and current measurement | JLCPCB |
+| Designator | Value / Part Number | Footprint | LCSC Part Number |
+|:---|:---|:---|:---|
+| C26 | 2.2uF | 0805 | [C377773](https://www.lcsc.com/product-detail/C377773.html) |
+| L2 | 8.2uH | IND-SMD_L7.0-W6.6_FXL0630 | [C167222](https://www.lcsc.com/product-detail/C167222.html) |
+| C19 | 3.3nF | 0603 | [C1613](https://www.lcsc.com/product-detail/C1613.html) |
+| R29 | 100K | 0402 | [C25741](https://www.lcsc.com/product-detail/C25741.html) |
+| R30 | 13.7K | 0603 | [C22793](https://www.lcsc.com/product-detail/C22793.html) |
+| C20 | 100pF | 0603 | [C14858](https://www.lcsc.com/product-detail/C14858.html) |
+| C21 | 10nF | 0805 | [C1710](https://www.lcsc.com/product-detail/C1710.html) |
+| R12 | 1.21K | 0805 | [C54531967](https://www.lcsc.com/product-detail/C54531967.html) |
+| R14 | 0.01 | 1206 | [C7467248](https://www.lcsc.com/product-detail/C7467248.html) |
+| C1, C12, C3, C33, C35, C37, C39, C5, C14, C16, C18, C2, C30, C25 | 100nF | 0805 | [C49678](https://www.lcsc.com/product-detail/C49678.html) |
+| Q3, Q4 | BSC014N06NS | POWERVDFN-8_L6.2-W5.2-P1.27-LS6.0-BL | [C113391](https://www.lcsc.com/product-detail/C113391.html) |
+| SW3 | RS601A-1020013BB | SW-TH_RS601A-1020013BB | [C5124216](https://www.lcsc.com/product-detail/C5124216.html) |
+| R3, R4 | 22 | 0402 | [C25092](https://www.lcsc.com/product-detail/C25092.html) |
+| U2 | CH340G | SOIC-16_3.9x9.9mm_P1.27mm | [C14267](https://www.lcsc.com/product-detail/C14267.html) |
+| U7 | 2920L500/30GR | F2920 | [C19078763](https://www.lcsc.com/product-detail/C19078763.html) |
+| C23, C24, C29 | 1uF | 0603 | [C15849](https://www.lcsc.com/product-detail/C15849.html) |
+| R20, R21 | 17.4K | 0805 | [C54532036](https://www.lcsc.com/product-detail/C54532036.html) |
+| C38 | 3.3uF | 0603 | [C51412](https://www.lcsc.com/product-detail/C51412.html) |
+| R11 | 18K | 0805 | [C54532045](https://www.lcsc.com/product-detail/C54532045.html) |
+| C28 | 150nF | 0603 | [C513735](https://www.lcsc.com/product-detail/C513735.html) |
+| R16 | 0 | 1206 | [C17888](https://www.lcsc.com/product-detail/C17888.html) |
+| U6 | LM51231QRGRRQ1 | VQFN-20_L3.5-W3.5-P0.50-BL-EP2.1 | [C6286802](https://www.lcsc.com/product-detail/C6286802.html) |
+| C22 | 270pF | 0603 | [C1608](https://www.lcsc.com/product-detail/C1608.html) |
+| C27 | 2.7nF | 0603 | [C1609](https://www.lcsc.com/product-detail/C1609.html) |
+| R18 | 5m | 1206 | [C7419996](https://www.lcsc.com/product-detail/C7419996.html) |
+| U4 | INA260 | TSSOP-16_4.4x5mm_P0.65mm | [C2155885](https://www.lcsc.com/product-detail/C2155885.html) |
+| L3 | 6uH | IND-SMD_L6.7-W6.7_CDRH6D26HPNP-4R7PC | [C879413](https://www.lcsc.com/product-detail/C879413.html) |
+| R10 | 12.4K | 0805 | [C2933297](https://www.lcsc.com/product-detail/C2933297.html) |
+| R22 | 50K | 0805 | [C2828840](https://www.lcsc.com/product-detail/C2828840.html) |
+| R17 | 3.74K | 0805 | [C2960937](https://www.lcsc.com/product-detail/C2960937.html) |
+| U5 | LM5116MHX | HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP | [C13755](https://www.lcsc.com/product-detail/C13755.html) |
+| R13, R19, R28 | 100K | 0805 | [C149504](https://www.lcsc.com/product-detail/C149504.html) |
+| R15, R24, R25, R26, R27, R31, R9 | 10K | 0805 | [C17414](https://www.lcsc.com/product-detail/C17414.html) |
+| DC1 | DC-005-A200 | DC-IN-TH_DC-005-A200 | [C720557](https://www.lcsc.com/product-detail/C720557.html) |
+| C11, C32, C34, C36, C4, C6 | 10uF | 0603 | [C19702](https://www.lcsc.com/product-detail/C19702.html) |
+| R1, R2 | 5.1K | 0805 | [C27834](https://www.lcsc.com/product-detail/C27834.html) |
+| R23 | 1K | 0805 | [C17513](https://www.lcsc.com/product-detail/C17513.html) |
+| R5, R6 | 4.7K | 0805 | [C17673](https://www.lcsc.com/product-detail/C17673.html) |
+| Y1 | 16MHz | Crystal_SMD_3225-4Pin_3.2x2.5mm | [C55155406](https://www.lcsc.com/product-detail/C55155406.html) |
+| L1 | 10uH | IND-SMD_L5.2-W5.2_MCW-0530 | [C181721](https://www.lcsc.com/product-detail/C181721.html) |
+| C13, C42, C43 | RVT470UF35V67RV0056 | CAP-SMD_BD10.0-L10.3-W10.3-LS11.0-FD | [C2836436](https://www.lcsc.com/product-detail/C2836436.html) |
+| C10, C7, C8, C9 | 22pF | 0805 | [C1804](https://www.lcsc.com/product-detail/C1804.html) |
+| R8 | 21K | 0805 | [C2933366](https://www.lcsc.com/product-detail/C2933366.html) |
+| C41 | 47uF | 0603 | [C140782](https://www.lcsc.com/product-detail/C140782.html) |
+| C31 | 15uF | 0805 | [C49296953](https://www.lcsc.com/product-detail/C49296953.html) |
+| Y2 | 12MHz | Crystal_SMD_3225-4Pin_3.2x2.5mm | [C55155400](https://www.lcsc.com/product-detail/C55155400.html) |
+| D1, D2 | SMBJ33A | SMB_L4.6-W3.6-LS5.3-RD | [C224019](https://www.lcsc.com/product-detail/C224019.html) |
+| U10, U8, U9 | MAX7219M/TR | SOP-24_L15.4-W7.5-P1.27-LS10.4-BL | [C6705351](https://www.lcsc.com/product-detail/C6705351.html) |
+| R7 | 102K | 0805 | [C2999517](https://www.lcsc.com/product-detail/C2999517.html) |
+| C40 | 68pF | 0402 | [C14441](https://www.lcsc.com/product-detail/C14441.html) |
+
+## Additional Component (Currently Out of Stock)
+
+| Part Number | LCSC Part Number | Availability | Last Known Price |
+|:---|:---|:---|---:|
+| CMPD2003TRPBFREE | [C17378378](https://www.lcsc.com/product-detail/C17378378.html) | Not in stock right now | $0.50 |
+
+*The CMPD2003TRPBFREE was last available for $0.50. This cost is not included in the current order total.*
+
+
 
 ---
 
@@ -289,11 +320,11 @@ BOM:
 ## Manufacturing Cost
 
 | Item | Cost |
-|--------|--------:|
-| PCB Fabrication | $4.00 |
-| PCB Assembly (PCBA) | $165.19 |
-| Shipping | $18.54 |
-| **Total JLCPCB Cost** | **$187.73** |
+|:---|---:|
+| PCB | $8.00 |
+| PCBA | $164.05 |
+| Shipping (E-Post) | $18.50 |
+| **Grand Total** | **$190.55** |
 
 ---
 
@@ -311,7 +342,7 @@ BOM:
 
 | Cost Component | Total |
 |----------------|--------:|
-| JLCPCB Manufacturing (PCB + PCBA + Shipping) | $187.73 |
+| JLCPCB Manufacturing (PCB + PCBA + Shipping) | $190.55 |
 | Robu.in Components | $17.69 |
 |Amazon.in||4.6$|
-| **Total Project Cost** | **$210.02** |
+| **Total Project Cost** | **$212.84** |
